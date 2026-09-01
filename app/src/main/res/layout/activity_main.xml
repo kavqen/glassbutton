@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="720dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/background"/>
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="720dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/background2"/>
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="720dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/background3"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <com.kavqen.tool.button.GlassHost
+        android:id="@+id/appBar"
+        android:layout_marginTop="40dp"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" >
+
+        <com.kavqen.tool.button.GlassButton
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="16dp"
+            app:glassIcon="@drawable/ic_arrow_back_24"
+            app:glassText="Back"
+            app:glassBorderWidth="2dp"
+            app:glassBorderAlpha=".35"
+            app:glassAlpha=".15"
+            app:glassTextBackgroundColor="?attr/colorSurface"
+            app:glassTextBackgroundRadius="50dp"
+            app:glassTextBackgroundAlpha=".35"
+            app:glassTextColor="?attr/colorOnSurface"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:layout_gravity="center"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <com.kavqen.tool.button.GlassButton
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="16dp"
+            app:glassBorderWidth="2dp"
+            app:glassIconSize="20dp"
+            app:glassAlpha=".35"
+            app:glassShadowColor="#000000"
+            app:glassShadowEnabled="true"
+            app:glassShadowAlpha=".5"
+            app:glassIcon="@drawable/ic_save_24"/>
+
+    </com.kavqen.tool.button.GlassHost>
+
+    <com.kavqen.tool.button.GlassButton
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        app:glassIcon="@drawable/ic_add_24"
+        app:glassIconSize="24dp"
+        app:glassText="Add"
+        app:glassTextBackgroundColor="?attr/colorSurface"
+        app:glassTextColor="?attr/colorOnSurface"
+        app:glassTextBackgroundAlpha="0.35"
+        app:glassTextBackgroundRadius="50dp"
+        app:glassBorderWidth="2dp"
+        app:glassBorderAlpha="0.35"
+        app:glassShadowAlpha="0.50"
+        app:glassAlpha="0.35"
+        app:glassIconSpacing="8dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="56dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
